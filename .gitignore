@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*service-account*.json
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+frontend/dist/
+*.log
+.firebase/
+firestore-debug.log
+dev-data.json
+docs/
