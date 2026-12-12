@@ -13,3 +13,4 @@ frontend/dist/
 firestore-debug.log
 dev-data.json
 docs/
+.agents/
